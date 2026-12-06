@@ -1,0 +1,2 @@
+2026-09-29 09:08:23 | post #28 | type:help | lang:ru |  | RESP: {"ok":true,"result":{"message_id":33,"from":{"id":8932616585,"is_bot":true,"first_name":"AdminkaTV","username":"AndrozonTV_bot"},"chat":{"id":201195463,"first_name":"Schmyga","username":"Schmyga","typ
+2026-12-06 18:48:31 | post #29 | type:help | lang:ru |  | RESP: {"ok":true,"result":{"message_id":34,"from":{"id":8932616585,"is_bot":true,"first_name":"AdminkaTV","username":"AndrozonTV_bot"},"chat":{"id":201195463,"first_name":"Schmyga","username":"Schmyga","typ
